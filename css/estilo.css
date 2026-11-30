@@ -1,0 +1,707 @@
+body {
+height: 100%;
+witdh: 100%;
+display: flex;
+flex-direction: column;
+gap: 1vh;
+background-color: #1A1A1A;
+}
+header {
+height: 25vh;
+witdh: 100%;
+}
+.logo {
+height: 25vh;
+witdh: 100%;
+background-color: #3F1212;
+display: flex;
+align-items: start;
+flex-direction: row;
+align-items: center;
+}
+.v {
+witdh: 20vh;
+height: 30vh;
+}
+.escrita {
+witdh: 50vh;
+height: auto;
+}
+.banner {
+height: 15vh;
+witdh: 100%;
+display: flex;
+background-color: #1A1A1A;
+flex-direction: row;
+gap: 1vh;
+}
+.musicos,.bandas,.inscricao,.oportunidades{
+ flex: 1;
+ height: 15vh;
+ display: flex;
+ justify-content: center;
+ align-items: center;
+ text-align: center;
+}
+.musicos {
+ background-color: darkred;
+}
+.bandas {
+ background-color: darkred;
+}
+.inscricao {
+ background-color: darkred;
+}
+.oportunidades {
+ background-color: darkred;
+}
+p {
+font-family: "Roboto mono", monospace ;
+color: #F2F2F7;
+}
+h1 {
+font-family: "Roboto mono", monospace ;
+color: #F2F2F7;
+}
+footer {
+  height: 50vh;
+  witdh: 100%;
+  background-color: #3F1212;
+  text-align: center;
+  justify-content: center;
+}
+.footer {
+display: flex;
+flex-direction: row;
+}
+.imagemsnois {
+height: 75vh;
+witdh: 100%;
+background-color: black ;
+}
+.imgpng {
+width: 100%;
+height: 100%;
+}
+.sobnois {
+	height: 85vh;
+    witdh: 100%;
+background-color: #1A1A1A ;
+display: flex;
+flex-direction: column;
+align-items: center;
+}
+.caixadoh1 {
+ width: 100%;
+ height: 15vh;
+ padding-top: 10vh;
+ padding-left: 10vh;
+}
+.caixadotexto {
+ witdh: 100%;
+ height:40vh;
+ max-width: 90%;
+ margin: 0 auto;
+ line-height: 1.5;
+ text-align: center;
+}
+.regu,.fire,.op,.info{
+ flex: 1;
+ height: 15vh;
+ display: flex;
+ justify-content: center;
+ align-items: center;
+ text-align: center;
+}
+.comp {
+justify-content: center;
+text-align: center;
+}
+.in {
+height: 5vh;
+witdh: 10vh;
+}
+.logos {
+display: flex;
+flex-direction: row;
+justify-content: center;
+}
+.v2 {
+witdh: 30vh;
+height: 20vh;
+}
+.caixao {
+    height: 150vh;
+    width: 100%;
+    background-color: white;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 10vh;
+}
+.organizacao {
+    width: 60%;
+    height: 150vh;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 5vh;
+    justify-content: center;
+    align-items: center;
+}
+.pe1,.pe2,.pe3,.pe4,.pe5,.pe6,.pe7,.pe8 {
+ flex: 1;
+ height:40vh ;
+ background-color: #1a1a1a;
+ align-items: center;
+ justify-content: center;
+}
+main {
+height: 160vh;
+witdh: 100%;
+background-color: white;
+padding-top: 20vh ;
+}
+.form1 {
+  display: flex;
+align-items: center;
+witdh: 80%;
+background-color: dimgray;
+}
+.input1 {
+width: 150vh;
+  height: 20vh;
+  border-radius: 8px;
+  background-color: whitesmoke;
+}
+.lupa {
+witdh: 10vh;
+height: 10vh; 
+}
+.caixinha {
+ height: 25vh;
+ witdh: 10vh;
+ background-color: #3B0706;
+ border: 1vh solid  #1a1a1a;
+ display: flex;
+ align-items: center;
+ justify-content: center;
+}
+.nome {
+margin-left: 2vh;
+}
+.idade {
+margin-left: 2vh;
+}
+.icone {
+witdh: 80%;
+height: 35vh;
+}
+.pei1,.pei2,.pei3,.pei4,.pei5,.pei6,.pei7,.pei8 {
+ flex: 1;
+ height:50vh ;
+ background-color: #D9D9D9;
+ align-items: center;
+ justify-content: center;
+}
+.maizin {
+height: 180vh;
+witdh: 100%;
+background-color: #1a1a1a;
+padding-top: 20vh ;
+}
+.organizacao2 {
+    width: 60%;
+    height: 150vh;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 5vh;
+    justify-content: center;
+    align-items: center;
+    background-color: #1a1a1a;
+}
+.caixao2 {
+    height: 150vh;
+    width: 100%;
+    background-color: #1A1A1A;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 10vh;
+}
+.pessoasdabanda {
+  witdh: 100%;
+  height: 25vh;
+}
+.caixinha2 {
+ height: 25vh;
+ witdh: 10vh;
+ background-color: #3B0706;
+ border: 1vh solid  #D9D9D9;
+ display: flex;
+ align-items: center;
+ justify-content: center;
+}
+.nome2 {
+margin-left: 2vh;
+color: black;
+}
+.requesito {
+margin-left: 2vh;
+color: black;
+}
+.caixadotexto2 {
+ witdh: 100%;
+ height:40vh;
+ max-width: 90%;
+ margin: 0 auto;
+ line-height: 1.5;
+ padding-top: 10vh;
+ padding-left: 10vh;
+}
+.forminput {
+  display: flex;
+  flex-direction: row;
+gap: 15vh;
+}
+.input2 {
+  width: 40vh;
+  height: 15vh; 
+  text-align: center;
+  border-radius: 20px;
+  background-color: #1a1a1a;
+  color: white;
+ }
+ .input3 {
+  width: 40vh;
+  height: 15vh; 
+  text-align: center;
+  border-radius: 20px;
+  background-color: #1a1a1a;
+  color: white;
+}
+.caixao1 {
+  height: 100vh;
+  width: 100%;
+  background-color: white;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.posicaodafala {
+ margin-right: 165vh;
+}
+.posicaodafalamenor {
+ margin-right: 125vh;
+}
+.form2 {
+ display: flex;
+ align-items: center;
+ flex-direction: column;
+}
+.inputform {
+  font-family: "Roboto mono", monospace ;
+  width: 180vh;
+  height: 20vh;
+  border-radius: 8px;
+  margin-bottom: 30vh;
+  background-color: #1a1a1a;
+}
+.cpf {
+  font-family: "Roboto mono", monospace ;
+  width: 180vh;
+  height: 20vh;
+  border-radius: 8px;
+  margin-bottom: 35vh;
+  background-color: #1a1a1a;
+}
+.mail {
+  font-family: "Roboto mono", monospace ;
+  width: 140vh;
+  height: 20vh;
+  border-radius: 8px;
+  margin-bottom: 20vh;
+  background-color: #1a1a1a;
+}
+.telefone {
+  font-family: "Roboto mono", monospace ;
+  width: 140vh;
+  height: 20vh;
+  border-radius: 8px;
+  margin-bottom: 20vh;
+  background-color: #1a1a1a;
+
+}
+.mains {
+height: 250vh;
+witdh: 100%;
+background-color: white;
+padding-top: 20vh ;
+}
+.caixalogar {
+  width: 40vh;
+  height: 10vh;
+  text-align: center;
+  border-radius: 15px;
+  background-color: darkred;
+   border: 1vh solid  #1a1a1a; 
+}
+.ppreto {
+color: #000000;
+}
+a {
+text-decoration: none;
+}
+@media (max-width: 600px) {
+body {
+height: 100%;
+witdh: 600px;
+display: flex;
+flex-direction: column;
+gap: 1vh;
+background-color: #1A1A1A;
+}
+header {
+height: 25vh;
+witdh: 100%;
+}
+.logo {
+height: 25vh;
+witdh: 100%;
+background-color: #3F1212;
+display: flex;
+flex-direction: row;
+align-items: center;
+}
+.v {
+witdh: 20vh;
+height: 25vh;
+}
+.escrita {
+witdh: 50vh;
+height: 5vh;
+}
+.banner {
+witdh: 100%;
+height: 145px;
+display: grid;
+background-color: #1A1A1A;
+grid-template-columns: 1fr 1fr;
+}
+.musicos,.bandas,.inscricao,.oportunidades{
+ flex: 1;
+ height: 75px;
+ display: flex;
+ justify-content: center;
+ align-items: center;
+ text-align: center;
+}
+.musicos {
+ background-color: darkred;
+}
+.bandas {
+ background-color: darkred;
+}
+.inscricao {
+ background-color: darkred;
+}
+.oportunidades {
+ background-color: darkred;
+}
+.imagemsnois {
+height: 75vh; 
+witdh: 100%;
+background-color: black ;
+}
+.imgpng {
+width: 100%;
+height: 100%;
+}
+.sobnois {
+  height: 85vh;
+    witdh: 100%;
+background-color: #1A1A1A ;
+display: flex;
+flex-direction: column;
+align-items: center;
+}
+.caixadoh1 {
+ width: 100%;
+ height: 15vh;
+ padding-top: 10vh;
+ padding-left: 10vh;
+}
+.caixadotexto {
+ witdh: 100%;
+ height:40vh;
+ line-height: 1.5;
+ text-align: center;
+}
+p {
+font-family: "Roboto mono", monospace ;
+color: #F2F2F7;
+}
+h1 {
+font-family: "Roboto mono", monospace ;
+color: #F2F2F7;
+}
+footer {
+  height: 55vh;
+  witdh: 100%;
+  background-color: #3F1212;
+  text-align: center;
+  justify-content: center;
+}
+.footer {
+display: flex;
+flex-direction: row;
+}
+.regu,.fire,.op,.info{
+ flex: 1;
+ height: 15vh;
+ display: flex;
+ justify-content: center;
+ align-items: center;
+ text-align: center;
+}
+.comp {
+justify-content: center;
+text-align: center;
+}
+.in {
+height: 5vh;
+witdh: 10vh;
+}
+.logos {
+display: flex;
+flex-direction: row;
+justify-content: center;
+}
+.v2 {
+witdh: 30vh;
+height: 20vh;
+}
+.caixao {
+    height: 150vh;
+    width: 100%;
+    background-color: white;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 10vh;
+}
+.organizacao {
+    width: 60%;
+    height: 150vh;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 5vh;
+    justify-content: center;
+    align-items: center;
+}
+.pe1,.pe2,.pe3,.pe4,.pe5,.pe6,.pe7,.pe8 {
+ flex: 1;
+ height:40vh ;
+ background-color: #1a1a1a;
+ align-items: center;
+ justify-content: center;
+}
+main {
+height: 160vh;
+witdh: 100%;
+background-color: white;
+padding-top: 20vh ;
+}
+.form1 {
+  display: flex;
+align-items: center;
+witdh: 80%;
+background-color: dimgray;
+}
+.input1 {
+  width: 400px;
+  height: 10vh;
+  border-radius: 8px;
+  background-color: whitesmoke;
+}
+.lupa {
+witdh: 10vh;
+height: 10vh; 
+}
+.caixinha {
+ height: 25vh;
+ witdh: 10vh;
+ background-color: #3B0706;
+ border: 1vh solid  #1a1a1a;
+ display: flex;
+ align-items: center;
+ justify-content: center;
+}
+.nome {
+margin-left: 2vh;
+}
+.idade {
+margin-left: 2vh;
+}
+.icone {
+witdh: 80%;
+height: 29vh;
+}
+.pei1,.pei2,.pei3,.pei4,.pei5,.pei6,.pei7,.pei8 {
+ flex: 1;
+ height:50vh ;
+ background-color: #D9D9D9;
+ align-items: center;
+ justify-content: center;
+}
+.maizin {
+height: 180vh;
+witdh: 100%;
+background-color: #1a1a1a;
+padding-top: 20vh ;
+}
+.organizacao2 {
+    width: 60%;
+    height: 150vh;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 5vh;
+    justify-content: center;
+    align-items: center;
+    background-color: #1a1a1a;
+}
+.caixao2 {
+    height: 150vh;
+    width: 100%;
+    background-color: #1A1A1A;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 10vh;
+}
+.pessoasdabanda {
+  witdh: 500px;
+  height: 20vh;
+}
+.caixinha2 {
+ height: 25vh;
+ witdh: 10vh;
+ background-color: #3B0706;
+ border: 1vh solid  #D9D9D9;
+ display: flex;
+ align-items: center;
+ justify-content: center;
+}
+.nome2 {
+margin-left: 2vh;
+color: black;
+}
+.requesito {
+margin-left: 2vh;
+color: black;
+}
+.caixadotexto2 {
+ witdh: 100%;
+ height:40vh;
+ line-height: 1.5;
+ padding-top: 10vh;
+ padding-left: 10vh;
+}
+.forminput {
+  display: flex;
+  flex-direction: row;
+  gap: 10vh;
+  margin-top: 150px;
+}
+.input2 {
+  width: 28vh;
+  height: 100px; 
+  text-align: center;
+  border-radius: 20px;
+  background-color: #1a1a1a;
+  color: white;
+ }
+ .input3 {
+  width: 28vh;
+  height: 100px; 
+  text-align: center;
+  border-radius: 20px;
+  background-color: #1a1a1a;
+  color: white;
+}
+.caixao1 {
+  height: 100vh;
+  width: 100%;
+  background-color: white;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.posicaodafala {
+ margin-right: 165vh;
+}
+.posicaodafalamenor {
+ margin-right: 125vh;
+}
+.form2 {
+ display: flex;
+ align-items: center;
+ flex-direction: column;
+}
+.inputform {
+  font-family: "Roboto mono", monospace ;
+  width: 500px;
+  height: 10vh;
+  border-radius: 8px;
+  margin-bottom: 30vh;
+  background-color: #1a1a1a;
+}
+.cpf {
+  font-family: "Roboto mono", monospace ;
+  width: 500px;
+  height: 10vh;
+  border-radius: 8px;
+  margin-bottom: 35vh;
+  background-color: #1a1a1a;
+}
+.mail {
+  font-family: "Roboto mono", monospace ;
+  width: 480px;
+  height: 10vh;
+  border-radius: 8px;
+  margin-bottom: 20vh;
+  background-color: #1a1a1a;
+}
+.telefone {
+  font-family: "Roboto mono", monospace ;
+  width: 480px;
+  height: 10vh;
+  border-radius: 8px;
+  margin-bottom: 20vh;
+  background-color: #1a1a1a;
+
+}
+.mains {
+height: 250vh;
+witdh: 100%;
+background-color: white;
+padding-top: 20vh ;
+}
+.caixalogar {
+  width: 40vh;
+  height: 10vh;
+  text-align: center;
+  border-radius: 15px;
+  background-color: darkred;
+   border: 1vh solid  #1a1a1a; 
+}
+.ppreto {
+color: #000000;
+}
+a {
+text-decoration: none;
+  }
+}
